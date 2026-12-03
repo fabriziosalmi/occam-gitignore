@@ -7,7 +7,7 @@
 [![CI](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml)
 [![Docs](https://github.com/fabriziosalmi/gitignore/actions/workflows/docs.yml/badge.svg)](https://fabriziosalmi.github.io/gitignore/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/fabriziosalmi/occam-gitignore/blob/main/LICENSE)
 
 `occam-gitignore` produces `.gitignore` files that are:
 
