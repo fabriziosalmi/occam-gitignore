@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+type: software
+message: "If you use occam-gitignore in research, benchmarks, or production documentation, please cite it as below."
+title: "occam-gitignore"
+abstract: "Generate the canonical .gitignore for any repo — deterministic, fast, hash-verifiable."
+authors:
+  - family-names: "Salmi"
+    given-names: "Fabrizio"
+    alias: "fabriziosalmi"
+repository-code: "https://github.com/fabriziosalmi/occam-gitignore"
+url: "https://github.com/fabriziosalmi/occam-gitignore"
+license: "MIT"
+version: "0.4.0"
+date-released: "2026-10-02"
+keywords:
+  - "cli"
+  - "deterministic"
+  - "gitignore"
+  - "pypi"
+  - "python"
+  - "developer-tools"
+  - "open-source"
