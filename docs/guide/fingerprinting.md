@@ -6,30 +6,32 @@ rules-table lookup.
 
 ## Default detectors
 
-The default `Fingerprinter` ships with **11 detectors**:
+The default `Fingerprinter` ships with **12 detectors**:
 
-| Feature      | Triggers on                                                  |
-|--------------|--------------------------------------------------------------|
-| `python`     | `pyproject.toml`, `requirements.txt`, `setup.py`, `*.py`     |
-| `node`       | `package.json`, `*.{js,mjs,cjs,jsx,ts,tsx}`                  |
-| `go`         | `go.mod`, `*.go`                                             |
-| `rust`       | `Cargo.toml`, `*.rs`                                         |
-| `docker`     | `Dockerfile`, `docker-compose.{yml,yaml}`                    |
-| `terraform`  | `*.tf`, `*.tfvars`                                           |
-| `jupyter`    | `*.ipynb`                                                    |
-| `java`       | `pom.xml`, `build.gradle{,.kts}`, `*.java`, `*.kt`           |
-| `ruby`       | `Gemfile`, `Rakefile`, `*.rb`, `*.gemspec`                   |
-| `csharp`     | `*.{csproj,sln,cs,fsproj,vbproj}`                            |
-| `swift`      | `Package.swift`, `*.swift`                                   |
+| Feature | Triggers on |
+|---------|-------------|
+| `python` | `pyproject.toml`, `requirements.txt`, `setup.py`, `setup.cfg`, `*.py` |
+| `node` | `package.json`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `bun.lock`, `bun.lockb` |
+| `go` | `go.mod`, `*.go` |
+| `rust` | `Cargo.toml`, `*.rs` |
+| `docker` | `Dockerfile`, `docker-compose.{yml,yaml}` |
+| `terraform` | `*.tf`, `*.tfvars` |
+| `jupyter` | `*.ipynb` |
+| `java` | `pom.xml`, `build.gradle{,.kts}`, `settings.gradle{,.kts}`, `*.java`, `*.kt`, `*.kts`, `*.gradle` |
+| `ruby` | `Gemfile`, `Gemfile.lock`, `*.gemspec` |
+| `csharp` | `*.{csproj,sln,cs,fsproj,vbproj}` |
+| `swift` | `Package.swift`, `*.swift` |
+| `ml` | `*.pt`, `*.onnx`, `*.gguf`, `*.safetensors` |
 
-A 12th feature, **`common`**, exists only as a template (`.DS_Store`,
-`.idea/`, `.vscode/`, `Thumbs.db`, etc.). It is not detected; it is
-**implicitly included** by `generate()` whenever the fingerprint is
-non-empty and a `common` template is present in the repository.
+Manifest and lock-file names match at any directory depth. Node and Ruby
+require a manifest or lock file (or a gemspec for Ruby); stray JavaScript,
+TypeScript or Ruby source files alone do not trigger their detectors.
 
-This decoupling matters: the fingerprint stays a pure description of what
-the tree contains. The decision to add OS/IDE patterns is a generation
-policy, applied in the generator.
+The 13th feature, **`common`**, is not a detector. The fingerprinter adds it
+implicitly whenever at least one detector matches, with the evidence path
+`(implicit)`. An empty fingerprint has no features, including `common`.
+This lets the generator select common OS/IDE ignore patterns from the
+fingerprint's features without a separate detection rule.
 
 ## Result shape
 
