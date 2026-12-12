@@ -14,7 +14,7 @@ The default `Fingerprinter` ships with **11 detectors**:
 | `node`       | `package.json`, `*.{js,mjs,cjs,jsx,ts,tsx}`                  |
 | `go`         | `go.mod`, `*.go`                                             |
 | `rust`       | `Cargo.toml`, `*.rs`                                         |
-| `docker`     | `Dockerfile`, `docker-compose.{yml,yaml}`                    |
+| `docker`     | `Dockerfile`, `docker-compose.{yml,yaml}`, `compose.{yml,yaml}` |
 | `terraform`  | `*.tf`, `*.tfvars`                                           |
 | `jupyter`    | `*.ipynb`                                                    |
 | `java`       | `pom.xml`, `build.gradle{,.kts}`, `*.java`, `*.kt`           |

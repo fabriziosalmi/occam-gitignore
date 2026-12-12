@@ -70,6 +70,8 @@ _DETECTORS: Final[tuple[Detector, ...]] = (
             _is_or_endswith("Dockerfile")(p)
             or _is_or_endswith("docker-compose.yml")(p)
             or _is_or_endswith("docker-compose.yaml")(p)
+            or _is_or_endswith("compose.yml")(p)
+            or _is_or_endswith("compose.yaml")(p)
         ),
     ),
     Detector(Feature("terraform"), _ext(".tf", ".tfvars")),
