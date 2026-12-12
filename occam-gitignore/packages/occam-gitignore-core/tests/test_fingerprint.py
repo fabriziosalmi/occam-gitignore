@@ -90,3 +90,9 @@ def test_node_and_ruby_need_a_manifest(tree: tuple[str, ...]) -> None:
 )
 def test_manifests_and_lockfiles_detect(tree: tuple[str, ...], expected: str) -> None:
     assert Feature(expected) in DefaultFingerprinter().fingerprint(tree).features
+
+
+@pytest.mark.parametrize("path", ["App.slnx", "src/App.slnx"])
+def test_slnx_solution_is_csharp(path: str) -> None:
+    fp = DefaultFingerprinter().fingerprint((path,))
+    assert Feature("csharp") in fp.features
