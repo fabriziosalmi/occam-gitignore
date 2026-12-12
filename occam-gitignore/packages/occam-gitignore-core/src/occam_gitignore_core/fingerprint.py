@@ -95,7 +95,7 @@ _DETECTORS: Final[tuple[Detector, ...]] = (
     ),
     Detector(
         Feature("csharp"),
-        _ext(".csproj", ".sln", ".cs", ".fsproj", ".vbproj"),
+        _ext(".csproj", ".sln", ".slnx", ".cs", ".fsproj", ".vbproj"),
     ),
     Detector(
         Feature("swift"),
