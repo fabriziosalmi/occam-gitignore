@@ -6,8 +6,8 @@ simple.
 ## Local setup
 
 ```bash
-git clone https://github.com/fabriziosalmi/gitignore.git
-cd gitignore/occam-gitignore
+git clone https://github.com/fabriziosalmi/occam-gitignore.git
+cd occam-gitignore/occam-gitignore
 uv sync
 ```
 

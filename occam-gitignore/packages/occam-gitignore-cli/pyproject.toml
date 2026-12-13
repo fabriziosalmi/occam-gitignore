@@ -30,7 +30,7 @@ dependencies = [
 
 [project.urls]
 Homepage = "https://github.com/fabriziosalmi/occam-gitignore"
-Documentation = "https://fabriziosalmi.github.io/gitignore/"
+Documentation = "https://fabriziosalmi.github.io/occam-gitignore/"
 Repository = "https://github.com/fabriziosalmi/occam-gitignore"
 Issues = "https://github.com/fabriziosalmi/occam-gitignore/issues"
 Changelog = "https://github.com/fabriziosalmi/occam-gitignore/blob/main/CHANGELOG.md"
