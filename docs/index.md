@@ -14,7 +14,7 @@ hero:
       link: /guide/architecture
     - theme: alt
       text: View on GitHub
-      link: https://github.com/fabriziosalmi/gitignore
+      link: https://github.com/fabriziosalmi/occam-gitignore
 
 features:
   - title: Deterministic by contract

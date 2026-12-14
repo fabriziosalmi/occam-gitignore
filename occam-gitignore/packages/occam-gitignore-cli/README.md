@@ -35,7 +35,7 @@ no hostname.
 
 ## Links
 
-- Source: https://github.com/fabriziosalmi/gitignore
+- Source: https://github.com/fabriziosalmi/occam-gitignore
 - Conformance spec: see `conformance/SPEC.md`
 - Algorithm reference: pure Python in `occam-gitignore-core`
 

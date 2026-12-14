@@ -51,8 +51,8 @@ export default defineConfig({
       {
         text: 'v0.1.3',
         items: [
-          { text: 'Changelog', link: 'https://github.com/fabriziosalmi/gitignore/blob/main/CHANGELOG.md' },
-          { text: 'Releases', link: 'https://github.com/fabriziosalmi/gitignore/releases' },
+          { text: 'Changelog', link: 'https://github.com/fabriziosalmi/occam-gitignore/blob/main/CHANGELOG.md' },
+          { text: 'Releases', link: 'https://github.com/fabriziosalmi/occam-gitignore/releases' },
           { text: 'Contributing', link: '/guide/contributing' },
         ],
       },
@@ -110,7 +110,7 @@ export default defineConfig({
     },
 
     socialLinks: [
-      { icon: 'github', link: 'https://github.com/fabriziosalmi/gitignore' },
+      { icon: 'github', link: 'https://github.com/fabriziosalmi/occam-gitignore' },
     ],
 
     footer: {
@@ -122,7 +122,7 @@ export default defineConfig({
     search: { provider: 'local' },
 
     editLink: {
-      pattern: 'https://github.com/fabriziosalmi/gitignore/edit/main/docs/:path',
+      pattern: 'https://github.com/fabriziosalmi/occam-gitignore/edit/main/docs/:path',
       text: 'Edit this page on GitHub',
     },
 

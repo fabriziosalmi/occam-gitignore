@@ -4,8 +4,8 @@
 >
 > _The simplest set of rules that explains the files to ignore._
 
-[![CI](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml)
-[![Docs](https://github.com/fabriziosalmi/gitignore/actions/workflows/docs.yml/badge.svg)](https://fabriziosalmi.github.io/gitignore/)
+[![CI](https://github.com/fabriziosalmi/occam-gitignore/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/occam-gitignore/actions/workflows/ci.yml)
+[![Docs](https://github.com/fabriziosalmi/occam-gitignore/actions/workflows/docs.yml/badge.svg)](https://fabriziosalmi.github.io/occam-gitignore/)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/fabriziosalmi/occam-gitignore/blob/main/LICENSE)
 
@@ -96,13 +96,13 @@ Inputs: `path` (default `.`), `mode` (`check`|`fix`, default `check`),
 
 ## Documentation
 
-Full documentation: **<https://fabriziosalmi.github.io/gitignore/>**
+Full documentation: **<https://fabriziosalmi.github.io/occam-gitignore/>**
 
-- [Getting started](https://fabriziosalmi.github.io/gitignore/guide/getting-started)
-- [Architecture](https://fabriziosalmi.github.io/gitignore/guide/architecture)
-- [Determinism](https://fabriziosalmi.github.io/gitignore/guide/determinism)
-- [Benchmark methodology](https://fabriziosalmi.github.io/gitignore/guide/benchmark)
-- [API reference](https://fabriziosalmi.github.io/gitignore/reference/core)
+- [Getting started](https://fabriziosalmi.github.io/occam-gitignore/guide/getting-started)
+- [Architecture](https://fabriziosalmi.github.io/occam-gitignore/guide/architecture)
+- [Determinism](https://fabriziosalmi.github.io/occam-gitignore/guide/determinism)
+- [Benchmark methodology](https://fabriziosalmi.github.io/occam-gitignore/guide/benchmark)
+- [API reference](https://fabriziosalmi.github.io/occam-gitignore/reference/core)
 
 ## License
 

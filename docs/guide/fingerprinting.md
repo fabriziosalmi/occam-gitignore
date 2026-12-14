@@ -14,12 +14,12 @@ The default `Fingerprinter` ships with **12 detectors**:
 | `node` | `package.json`, `package-lock.json`, `yarn.lock`, `pnpm-lock.yaml`, `bun.lock`, `bun.lockb` |
 | `go` | `go.mod`, `*.go` |
 | `rust` | `Cargo.toml`, `*.rs` |
-| `docker` | `Dockerfile`, `docker-compose.{yml,yaml}` |
+| `docker` | `Dockerfile`, `docker-compose.{yml,yaml}`, `compose.{yml,yaml}` |
 | `terraform` | `*.tf`, `*.tfvars` |
 | `jupyter` | `*.ipynb` |
 | `java` | `pom.xml`, `build.gradle{,.kts}`, `settings.gradle{,.kts}`, `*.java`, `*.kt`, `*.kts`, `*.gradle` |
 | `ruby` | `Gemfile`, `Gemfile.lock`, `*.gemspec` |
-| `csharp` | `*.{csproj,sln,cs,fsproj,vbproj}` |
+| `csharp` | `*.{csproj,sln,slnx,cs,fsproj,vbproj}` |
 | `swift` | `Package.swift`, `*.swift` |
 | `ml` | `*.pt`, `*.onnx`, `*.gguf`, `*.safetensors` |
 
