@@ -19,7 +19,7 @@ The default `Fingerprinter` ships with **11 detectors**:
 | `jupyter`    | `*.ipynb`                                                    |
 | `java`       | `pom.xml`, `build.gradle{,.kts}`, `*.java`, `*.kt`           |
 | `ruby`       | `Gemfile`, `Rakefile`, `*.rb`, `*.gemspec`                   |
-| `csharp`     | `*.{csproj,sln,cs,fsproj,vbproj}`                            |
+| `csharp`     | `*.{csproj,sln,slnx,cs,fsproj,vbproj}`                       |
 | `swift`      | `Package.swift`, `*.swift`                                   |
 
 A 12th feature, **`common`**, exists only as a template (`.DS_Store`,

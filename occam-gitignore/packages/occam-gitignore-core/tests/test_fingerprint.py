@@ -105,3 +105,9 @@ def test_compose_file_is_docker(path: str) -> None:
 def test_name_ending_in_compose_is_not_docker(path: str) -> None:
     fp = DefaultFingerprinter().fingerprint((path,))
     assert Feature("docker") not in fp.features
+
+
+@pytest.mark.parametrize("path", ["App.slnx", "src/App.slnx"])
+def test_slnx_solution_is_csharp(path: str) -> None:
+    fp = DefaultFingerprinter().fingerprint((path,))
+    assert Feature("csharp") in fp.features
