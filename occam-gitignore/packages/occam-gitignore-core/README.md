@@ -29,7 +29,7 @@ content = generate(
 )
 ```
 
-See https://github.com/fabriziosalmi/gitignore for the full project,
+See https://github.com/fabriziosalmi/occam-gitignore for the full project,
 conformance suite, and specification.
 
 MIT licensed.

@@ -9,8 +9,8 @@ the process is short.
 Requirements: Python ≥ 3.11 and [`uv`](https://docs.astral.sh/uv/).
 
 ```bash
-git clone https://github.com/fabriziosalmi/gitignore
-cd gitignore/occam-gitignore
+git clone https://github.com/fabriziosalmi/occam-gitignore
+cd occam-gitignore/occam-gitignore
 uv sync
 uv run pytest -q
 uv run ruff check .
@@ -34,7 +34,7 @@ The repo is a uv workspace with 6 packages under `packages/`. See
 ## Adding a new ecosystem (template + fingerprint rule)
 
 1. Add `data/templates/<feature>.gitignore`.
-2. Add fingerprint evidence in `occam_gitignore_core/_fingerprint.py`.
+2. Add fingerprint evidence in `occam_gitignore_core/fingerprint.py`.
 3. Regenerate the conformance corpus:
    `uv run python conformance/generate_cases.py`.
 4. Add a snapshot case in

@@ -3,7 +3,7 @@
 > Generate the canonical `.gitignore` for any repo: **deterministic**, **fast**, **hash-verifiable**.
 
 [![PyPI](https://img.shields.io/pypi/v/occam-gitignore.svg)](https://pypi.org/project/occam-gitignore/)
-[![CI](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/gitignore/actions/workflows/ci.yml)
+[![CI](https://github.com/fabriziosalmi/occam-gitignore/actions/workflows/ci.yml/badge.svg)](https://github.com/fabriziosalmi/occam-gitignore/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
 Same files in your repo → same `.gitignore`, byte-for-byte, every time. No randomness, no LLM, no
@@ -314,7 +314,7 @@ Determinism is enforced by:
 - 5 snapshot tests that fail loudly on any drift.
 - Property-based tests (Hypothesis) for idempotence, determinism, and merge associativity.
 
-Full developer docs: <https://fabriziosalmi.github.io/gitignore/>
+Full developer docs: <https://fabriziosalmi.github.io/occam-gitignore/>
 
 ---
 
@@ -340,8 +340,8 @@ Not yet. The architecture is general enough; if you need them, open an issue.
 ## Contributing
 
 ```bash
-git clone https://github.com/fabriziosalmi/gitignore
-cd gitignore/occam-gitignore
+git clone https://github.com/fabriziosalmi/occam-gitignore
+cd occam-gitignore/occam-gitignore
 uv sync
 uv run pytest
 uv run ruff check .

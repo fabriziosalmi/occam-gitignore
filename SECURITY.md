@@ -15,7 +15,7 @@ versions receive no security backports.
 **Do not** open a public GitHub issue.
 
 Please use **GitHub Security Advisories** for this repository:
-<https://github.com/fabriziosalmi/gitignore/security/advisories/new>
+<https://github.com/fabriziosalmi/occam-gitignore/security/advisories/new>
 
 Or email the maintainer (preferred contact in repo profile).
 
